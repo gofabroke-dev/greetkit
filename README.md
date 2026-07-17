@@ -10,3 +10,10 @@ from greet import greeting
 print(greeting("Robert"))  # -> "Hello, Robert!"
 print(greeting(""))        # -> "Hello there!"
 ```
+
+## Running the tests
+
+```bash
+pip install pytest
+python -m pytest
+```
